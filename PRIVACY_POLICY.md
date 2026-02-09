@@ -246,4 +246,4 @@ Este aplicativo cumpre com:
 
 Se você tiver dúvidas ou preocupações sobre esta Política de Privacidade, entre em contato conosco em:
 
-**E-mail:** gusjav35@gmail.com
+**E-mail:** gustavofrancomarketing@gmail.com
